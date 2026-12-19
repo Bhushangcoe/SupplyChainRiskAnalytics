@@ -51,6 +51,13 @@ Created an interactive dashboard containing:
 - Shipment analysis bar chart.
 - Monthly trend line chart.
 - Interactive country selection for country-specific insights.
+- ## Dashboard Preview
+
+### Supply Chain Overview – Part 1
+![Dashboard Part 1](tableau/SupplyChainDashboard_1.png)
+
+### Supply Chain Overview – Part 2
+![Dashboard Part 2](tableau/SupplyChainDashboard_2.png)
 
 ## Key Findings
 
