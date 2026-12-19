@@ -1,0 +1,11 @@
+asn_dn,line_item_records,country_unique,country_missing,mode_unique,scheduled_unique,delivered_unique,country_nulls,mode_nulls,scheduled_nulls,delivered_nulls,country_conflict,mode_conflict,scheduled_date_conflict,delivered_date_conflict,has_conflict,has_missing_values,quality_category
+ASN-19166,54,1,54,1,2,1,0,0,0,0,False,False,True,False,True,False,Conflicting values
+ASN-26928,2,1,2,1,2,1,0,0,0,0,False,False,True,False,True,False,Conflicting values
+ASN-29386,2,1,2,1,2,1,0,0,0,0,False,False,True,False,True,False,Conflicting values
+ASN-5446,2,1,2,1,2,1,0,0,0,0,False,False,True,False,True,False,Conflicting values
+ASN-5458,2,1,2,1,2,1,0,0,0,0,False,False,True,False,True,False,Conflicting values
+ASN-9179,2,1,2,1,2,1,0,0,0,0,False,False,True,False,True,False,Conflicting values
+ASN-9195,2,1,2,1,2,1,0,0,0,0,False,False,True,False,True,False,Conflicting values
+ASN-9477,2,1,2,1,2,1,0,0,0,0,False,False,True,False,True,False,Conflicting values
+ASN-9486,2,1,2,1,2,1,0,0,0,0,False,False,True,False,True,False,Conflicting values
+ASN-9945,2,1,2,1,2,1,0,0,0,0,False,False,True,False,True,False,Conflicting values
